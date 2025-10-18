@@ -1,0 +1,898 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+@font-face {
+  font-family: font1;
+  src: url(./Assets/fonts/1ZFS7N918ojhhd0nQWdj3jz4w.woff2);
+}
+@font-face {
+  font-family: font2;
+  src: url(./Assets/fonts/L0xTDF4xlVMF-BfR8bXMIhJHg45mwgGEFl0_3vrtSM1J-gEPT5Ese6hmHSh0mQ.woff2);
+}
+@font-face {
+  font-family: font3;
+  src: url(./Assets/fonts/WNDVG7O66ENLOD43GS7FBUCC4KMT5OM2.woff2);
+}
+@font-face {
+  font-family: font4;
+  src: url(./Assets/fonts/XESIRBQU62YFBC7YQZI6D2NT5CNZ4PPU.woff2);
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+  background-color: #121212;
+}
+
+main {
+  width: 100%;
+}
+main nav {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.7rem;
+}
+main #nav-left h1 {
+  font-family: font4;
+  font-size: 1rem;
+  color: white;
+  text-transform: uppercase;
+  margin-left: 1rem;
+  font-weight: 300;
+}
+main #nav-right #menu-div {
+  display: none;
+}
+main #nav-right button {
+  padding: 0.6rem 0.9rem;
+  background-color: #1e1e1e;
+  border: none;
+  border-radius: 5px;
+  font-family: font4;
+  font-size: 0.7rem;
+  color: white;
+  text-transform: uppercase;
+  text-transform: uppercase;
+}
+main #nav-right #yellow-btn {
+  background-color: #cebd63;
+  color: black;
+}
+main section {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 0.5rem 0 0.5rem;
+  gap: 9px;
+}
+main section .hero-left {
+  height: 100vh;
+  width: 50%;
+}
+main section .hero-left img {
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  opacity: 0.7;
+}
+main section .hero-right {
+  height: 100vh;
+  width: 50%;
+  border-radius: 10px;
+  padding-left: 2.6rem;
+  color: white;
+  background-color: #1e1e1e;
+}
+main section .hero-right h3 {
+  font-family: font2;
+  font-size: 0.6rem;
+  color: rgba(255, 255, 255, 0.772);
+  text-transform: uppercase;
+  text-transform: uppercase;
+  margin-top: 3rem;
+}
+main section .hero-right h1 {
+  font-family: font3;
+  font-size: 2.3rem;
+  color: white;
+  text-transform: uppercase;
+  text-transform: uppercase;
+  margin-top: 12rem;
+  width: 80%;
+  font-weight: 500;
+  line-height: 1.2;
+}
+main section .hero-right p {
+  font-family: font3;
+  font-size: 0.8rem;
+  color: white;
+  text-transform: uppercase;
+  margin-top: 0.6rem;
+  width: 85%;
+  opacity: 0.8;
+  line-height: 1.6;
+  font-weight: 400;
+  text-transform: none;
+}
+main section .hero-right button {
+  background-color: transparent;
+  border: none;
+  font-family: font3;
+  font-size: 0.7rem;
+  color: white;
+  text-transform: uppercase;
+  text-transform: uppercase;
+  margin-top: 2rem;
+}
+main section .hero-right button i {
+  padding: 0.7rem;
+  border-radius: 50px;
+  background-color: #292929;
+  margin-right: 1rem;
+}
+main .btm-container {
+  width: 100%;
+  height: 22vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  justify-content: space-around;
+}
+main .btm-container #btm {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-direction: column;
+}
+main .btm-container #btm h1 {
+  font-family: font2;
+  font-size: 0.6rem;
+  color: white;
+  text-transform: uppercase;
+  opacity: 0.8;
+  font-weight: 400;
+  text-transform: uppercase;
+}
+main .btm-container #btm h2 {
+  margin-top: -7%;
+  font-family: font3;
+  font-size: 2.6rem;
+  color: white;
+  text-transform: uppercase;
+  font-weight: 200;
+}
+main .page-2 {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 0.5rem 0 0.5rem;
+  gap: 9px;
+}
+main .page-2 .page2-left {
+  height: 100%;
+  width: 50%;
+  background-color: #1e1e1e;
+  border-radius: 10px;
+  padding-left: 2.6rem;
+}
+main .page-2 .page2-left h3 {
+  font-family: font2;
+  font-size: 0.6rem;
+  color: rgba(255, 255, 255, 0.772);
+  text-transform: uppercase;
+  margin-top: 3rem;
+}
+main .page-2 .page2-left h1 {
+  font-family: font3;
+  font-size: 2rem;
+  color: white;
+  text-transform: uppercase;
+  text-transform: uppercase;
+  margin-top: 12rem;
+  font-weight: 500;
+  line-height: 1.2;
+}
+main .page-2 .page2-left .para {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 1.5rem;
+  margin-right: 2rem;
+}
+main .page-2 .page2-left .para p {
+  font-family: font3;
+  font-size: 0.8rem;
+  color: white;
+  text-transform: uppercase;
+  margin-top: 0.6rem;
+  opacity: 0.8;
+  line-height: 1.6;
+  font-weight: 400;
+  text-transform: none;
+}
+main .page-2 .page2-right {
+  height: 100%;
+  width: 50%;
+}
+main .page-2 .page2-right img {
+  height: 100%;
+  border-radius: 10px;
+  opacity: 0.7;
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+main .page-3 {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 0.5rem 0 0.5rem;
+  gap: 9px;
+  margin-top: 1rem;
+}
+main .page-3 .page3-left {
+  height: 100%;
+  width: 50%;
+}
+main .page-3 .page3-left img {
+  height: 100%;
+  border-radius: 10px;
+  opacity: 0.7;
+  width: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+main .page-3 .page3-right {
+  height: 100%;
+  width: 50%;
+  background-color: #1e1e1e;
+  border-radius: 10px;
+  padding-left: 2.6rem;
+}
+main .page-3 .page3-right h3 {
+  font-family: font2;
+  font-size: 0.6rem;
+  color: rgba(255, 255, 255, 0.772);
+  text-transform: uppercase;
+  margin-top: 3rem;
+}
+main .page-3 .page3-right h1 {
+  font-family: font3;
+  font-size: 2rem;
+  color: white;
+  text-transform: uppercase;
+  text-transform: uppercase;
+  margin-top: 12rem;
+  font-weight: 500;
+  line-height: 1.2;
+}
+main .page-3 .page3-right .para {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-top: 1.5rem;
+  margin-right: 2rem;
+}
+main .page-3 .page3-right .para p {
+  font-family: font3;
+  font-size: 0.8rem;
+  color: white;
+  text-transform: uppercase;
+  margin-top: 0.6rem;
+  opacity: 0.8;
+  line-height: 1.6;
+  font-weight: 400;
+  text-transform: none;
+}
+main .btm-2 {
+  height: 15vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 2rem;
+}
+main .btm-2 h1 {
+  font-family: font4;
+  font-size: 2rem;
+  color: white;
+  text-transform: uppercase;
+  font-weight: 300;
+}
+main .btm-2 button {
+  background-color: transparent;
+  border: none;
+  font-family: font4;
+  font-size: 0.9rem;
+  color: white;
+  text-transform: uppercase;
+  text-transform: uppercase;
+}
+main .btm-2 button i {
+  padding: 0.5rem;
+  border-radius: 50px;
+  background-color: #292929;
+  margin-right: 1rem;
+  font-size: 1rem;
+  font-weight: 300;
+}
+main .page-4 {
+  height: 55vh;
+  width: 100%;
+}
+main .page-4 .page4-top {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 0.6rem;
+}
+main .page-4 .page4-top #second {
+  background-image: url(./Assets/images/card2.avif);
+}
+main .page-4 .page4-top #third {
+  background-image: url(./Assets/images/card3.avif);
+}
+main .page-4 .page4-top .cards {
+  height: 100%;
+  width: 33%;
+  border-radius: 10px;
+  background-image: url(./Assets/images/card1.avif);
+  background-position: center;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-direction: column;
+  opacity: 0.7;
+}
+main .page-4 .cards .icon {
+  display: flex;
+  justify-content: end;
+  height: 10%;
+  margin-left: 11rem;
+  align-items: center;
+  margin-top: 1.2rem;
+  gap: 8px;
+}
+main .page-4 .cards .icon i {
+  padding: 0.4rem;
+  background-color: #282422;
+  border-radius: 50%;
+  color: white;
+  font-size: 0.8rem;
+  font-weight: 100;
+}
+main .page-4 .card-btm {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem;
+  width: 95%;
+  border-radius: 5px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  border: 0.7px solid rgba(255, 255, 255, 0.25);
+  margin-bottom: 0.4rem;
+}
+main .page-4 .card-btm h1 {
+  font-family: font3;
+  font-size: 1rem;
+  color: white;
+  text-transform: uppercase;
+  font-weight: 400;
+}
+main .page-4 .card-btm h3 {
+  font-family: font2;
+  font-size: 0.6rem;
+  color: white;
+  text-transform: uppercase;
+  font-weight: 300;
+}
+main .view-5 {
+  margin-top: 1rem;
+  height: 60vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 1rem;
+  gap: 9px;
+}
+main .view-5 #view-5-btm-left {
+  width: 50%;
+  height: 100%;
+}
+main .view-5 #view-5-btm-left img {
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  opacity: 0.7;
+}
+main .view-5 #view-5-btm-right {
+  height: 100%;
+  width: 50%;
+  border-radius: 10px;
+  padding-left: 2.6rem;
+  color: white;
+  background-color: #1e1e1e;
+}
+main .view-5 #view-5-btm-right h3 {
+  font-family: font2;
+  font-size: 0.6rem;
+  color: rgba(255, 255, 255, 0.772);
+  text-transform: uppercase;
+  text-transform: uppercase;
+  margin-top: 3rem;
+}
+main .view-5 #view-5-btm-right h1 {
+  font-family: font4;
+  font-size: 2rem;
+  color: white;
+  text-transform: uppercase;
+  text-transform: uppercase;
+  margin-top: 1rem;
+  width: 90%;
+  font-weight: 500;
+  line-height: 1.2;
+}
+main .view-5 #view-5-btm-right button {
+  background-color: transparent;
+  border: none;
+  font-family: font4;
+  font-size: 0.7rem;
+  color: white;
+  text-transform: uppercase;
+  text-transform: uppercase;
+  margin-top: 9rem;
+}
+main .view-5 #view-5-btm-right button i {
+  padding: 0.4rem;
+  border-radius: 50px;
+  background-color: #292929;
+  margin-right: 0.7rem;
+  font-size: 1rem;
+  font-weight: 300;
+  opacity: 0.8;
+}
+main .page-6 {
+  height: 35vh;
+  width: 100%;
+  margin-top: 1rem;
+  padding: 0 1rem;
+}
+main .page-6 .page6-top {
+  background-color: #d9c35c;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  height: 100%;
+}
+main .page-6 .page6-top .page6-text {
+  padding: 0 2rem;
+}
+main .page-6 .page6-top .page6-text p {
+  font-family: font2;
+  font-size: 0.7rem;
+  color: black;
+  text-transform: uppercase;
+}
+main .page-6 .page6-top .page6-text h1 {
+  font-family: font4;
+  font-size: 2.7rem;
+  color: black;
+  text-transform: uppercase;
+  font-weight: 300;
+  line-height: 1;
+}
+main .page-6 .page6-top .btn {
+  padding: 0.7rem 1.4rem;
+  background-color: black;
+  font-family: font2;
+  font-size: 0.6rem;
+  color: rgba(255, 255, 255, 0.895);
+  text-transform: uppercase;
+  margin-right: 2rem;
+  border-radius: 5px;
+  border: none;
+}
+main .view-7 {
+  height: 60vh;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 1rem;
+  margin-top: 1rem;
+  gap: 10px;
+  padding-bottom: 0.6rem;
+}
+main .view7-left {
+  height: 100%;
+  width: 30%;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  background-color: #1e1e1e;
+}
+main .view7-left h1 {
+  font-family: font4;
+  font-size: 1rem;
+  color: white;
+  text-transform: uppercase;
+  margin-left: 2rem;
+  margin-top: 2rem;
+  font-weight: 300;
+}
+main .view7-left .social-links {
+  margin-top: 8rem;
+  margin-left: 2rem;
+}
+main .view7-left .social-links h2 {
+  font-family: font2;
+  font-size: 0.7rem;
+  color: rgba(255, 255, 255, 0.724);
+  text-transform: uppercase;
+  font-weight: 200;
+  margin-bottom: 1rem;
+}
+main .view7-left .social-links h2 i {
+  margin-right: 1rem;
+  font-size: 0.9rem;
+}
+main .view7-right {
+  border-radius: 10px;
+  width: 70%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-direction: column;
+  height: 100%;
+}
+main .view7-right .view7-right-top {
+  padding: 0 2rem;
+  border-radius: 10px;
+  width: 100%;
+  height: 78%;
+  background-color: #1e1e1e;
+}
+main .view7-right .view7-right-top .coloumn {
+  height: 70%;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+main .view7-right .view7-right-top .coloumn .cols {
+  height: 100%;
+  text-align: start;
+  flex-direction: column;
+}
+main .view7-right .view7-right-top .coloumn .cols h1 {
+  font-family: font4;
+  font-size: 0.8rem;
+  color: white;
+  text-transform: uppercase;
+  margin-top: 1rem;
+  font-weight: 300;
+}
+main .view7-right .view7-right-top .coloumn .cols h3 {
+  font-family: font2;
+  font-size: 0.6rem;
+  color: rgba(255, 255, 255, 0.555);
+  text-transform: uppercase;
+  font-weight: 500;
+  margin-bottom: 0.7rem;
+  margin-top: 0.8rem;
+}
+main .view7-right .view7-right-top button {
+  padding: 0.7rem 1.4rem;
+  background-color: #cebd63;
+  font-family: font2;
+  font-size: 0.6rem;
+  color: rgb(0, 0, 0);
+  text-transform: uppercase;
+  margin-right: 2rem;
+  border-radius: 5px;
+  border: none;
+  margin-top: 1rem;
+}
+main .view7-right-bottom {
+  border-radius: 10px;
+  height: 20%;
+  background-color: #1e1e1e;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+main .view7-right-bottom .view7-right-bottom-left {
+  margin-left: 2rem;
+}
+main .view7-right-bottom .view7-right-bottom-left p {
+  font-family: font2;
+  font-size: 0.6rem;
+  color: rgba(255, 255, 255, 0.801);
+  text-transform: uppercase;
+}
+main .view7-right-bottom .view7-right-bottom-right {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-right: 2rem;
+}
+main .view7-right-bottom .view7-right-bottom-right h1 {
+  font-family: font4;
+  font-size: 0.7rem;
+  color: rgba(255, 255, 255, 0.646);
+  text-transform: uppercase;
+}
+
+@media (max-width: 600px) {
+  main #nav-left h1 {
+    font-size: 1.8rem;
+  }
+  main #links {
+    display: none;
+  }
+  main #nav-right #menu-div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  main #nav-right #menu-div #cart {
+    padding: 0.7rem 2rem;
+    font-size: 1rem;
+    margin-right: 1rem;
+  }
+  main #nav-right #menu-div i {
+    color: white;
+    font-size: 2rem;
+  }
+  main .page-1 {
+    flex-direction: column;
+    height: 100%;
+  }
+  main .page-1 .hero-left {
+    width: 100%;
+    height: 60%;
+  }
+  main .page-1 .hero-right {
+    width: 100%;
+    height: 100%;
+  }
+  main .page-1 .hero-right h3 {
+    font-size: 1.7rem;
+  }
+  main .page-1 .hero-right h1 {
+    margin-top: 3rem;
+  }
+  main .page-1 .hero-right button {
+    margin-top: 2rem;
+    margin-bottom: 3rem;
+  }
+  main .btm-container {
+    flex-wrap: wrap;
+  }
+  main .btm-container #btm {
+    width: 50%;
+  }
+  main .btm-container #btm h1 {
+    margin-top: 2rem;
+    font-size: 0.8rem;
+  }
+  main .btm-container #btm h2 {
+    font-size: 3rem;
+  }
+  main .page-2 {
+    flex-direction: column-reverse;
+    height: 100%;
+    margin-top: 1rem;
+  }
+  main .page-2 .page2-left {
+    width: 100%;
+  }
+  main .page-2 .page2-left h3 {
+    font-size: 1.5rem;
+  }
+  main .page-2 .page2-left h1 {
+    margin-top: 1rem;
+  }
+  main .page-2 .page2-left .para {
+    flex-direction: column;
+  }
+  main .page-2 .page2-left .para p {
+    font-size: 1rem;
+    margin-bottom: 1.5rem;
+  }
+  main .page-2 .page2-right {
+    width: 100%;
+    height: 100%;
+  }
+  main .page-3 {
+    flex-direction: column;
+    height: 100%;
+    margin-top: 2rem;
+  }
+  main .page-3 .page3-left {
+    width: 100%;
+  }
+  main .page-3 .page3-right {
+    width: 100%;
+  }
+  main .page-3 .page3-right h3 {
+    font-size: 1.5rem;
+  }
+  main .page-3 .page3-right h1 {
+    margin-top: 1rem;
+  }
+  main .page-3 .page3-right .para {
+    flex-direction: column;
+  }
+  main .page-3 .page3-right .para p {
+    font-size: 1rem;
+    margin-bottom: 1.5rem;
+  }
+  main .btm-2 {
+    margin-top: 1rem;
+    justify-content: center;
+    height: 10vh;
+  }
+  main .btm-2 button {
+    display: none;
+  }
+  main .page-4 {
+    height: 100vh;
+    width: 100%;
+  }
+  main .page-4 .page4-top {
+    flex-direction: column;
+  }
+  main .page-4 .page4-top .cards {
+    margin-bottom: 1rem;
+    width: 100%;
+  }
+  main .page-4 .page4-top .cards .icon {
+    margin-left: 15rem;
+    margin-top: 2rem;
+  }
+  main .view-5 {
+    flex-direction: column;
+    height: 100%;
+    margin-top: 2rem;
+  }
+  main .view-5 #view-5-btm-left {
+    width: 100%;
+    height: 40vh;
+  }
+  main .view-5 #view-5-btm-right {
+    width: 100%;
+    height: 100%;
+  }
+  main .view-5 #view-5-btm-right h3 {
+    font-size: 1.3rem;
+  }
+  main .view-5 #view-5-btm-right h1 {
+    margin-top: 1rem;
+    width: 100%;
+  }
+  main .view-5 #view-5-btm-right button {
+    margin-top: 2rem;
+    margin-bottom: 4rem;
+    font-size: 1.2rem;
+  }
+  main .view-5 #view-5-btm-right button i {
+    font-size: 1.5rem;
+    padding: 0.8rem;
+  }
+  main .page-6 {
+    width: 100%;
+    height: 100%;
+  }
+  main .page-6 .page6-top {
+    flex-direction: column;
+    justify-content: space-around;
+  }
+  main .page-6 .page6-top .page6-text p {
+    font-size: 1.5rem;
+    margin-top: 1rem;
+  }
+  main .page-6 .page6-top .page6-text h1 {
+    width: 100%;
+    margin-top: 2rem;
+    margin-bottom: 0;
+  }
+  main .page-6 .page6-top .btn {
+    width: 80%;
+    margin-top: 1rem;
+    margin-bottom: 3rem;
+    font-size: 1rem;
+    padding: 1rem 2rem;
+  }
+  main .view-7 {
+    height: 100%;
+    width: 100%;
+    flex-direction: column;
+  }
+  main .view-7 .view7-left {
+    width: 100%;
+  }
+  main .view-7 .view7-left h1 {
+    font-size: 2rem;
+  }
+  main .view-7 .view7-left .social-links {
+    margin-top: 4rem;
+    margin-bottom: 2rem;
+  }
+  main .view-7 .view7-left .social-links h2 {
+    font-size: 1rem;
+  }
+  main .view-7 .view7-left .social-links i {
+    font-size: 1rem;
+  }
+  main .view-7 .view7-right {
+    height: 100%;
+    width: 100%;
+    flex-direction: column;
+  }
+  main .view-7 .view7-right .coloumn {
+    height: 100%;
+    width: 100%;
+    flex-direction: column;
+  }
+  main .view-7 .view7-right .coloumn .cols {
+    height: 100%;
+    width: 100%;
+  }
+  main .view-7 .view7-right .coloumn .cols h1 {
+    font-size: 2rem;
+  }
+  main .view-7 .view7-right .coloumn .cols h3 {
+    font-size: 1rem;
+  }
+  main .view-7 .view7-right button {
+    margin-bottom: 3rem;
+    width: 70%;
+    font-size: 1rem;
+  }
+  main .view-7 .view7-right-bottom {
+    flex-direction: column;
+    height: 100%;
+    width: 100%;
+    margin-top: 1rem;
+  }
+  main .view-7 .view7-right-bottom .view7-right-bottom-left {
+    margin-top: 1rem;
+  }
+  main .view-7 .view7-right-bottom .view7-right-bottom-left p {
+    font-size: 0.8rem;
+  }
+  main .view-7 .view7-right-bottom .view7-right-bottom-right {
+    margin-left: 4rem;
+    align-items: center;
+    margin-top: 0.6rem;
+    margin-bottom: 1rem;
+  }
+  main .view-7 .view7-right-bottom .view7-right-bottom-right h1 {
+    font-size: 1rem;
+  }
+}/*# sourceMappingURL=style.css.map */
